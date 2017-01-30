@@ -1,0 +1,2 @@
+No matter how you run your acne prone Skin Care regiment, the key is to practice prevention. Avoid putting anything on your own face that is greasy, including sunscreen and excessive makeup so that ones that are oil free won't clog the pores, and make an effort to use them. Try and keep your hair further away from your face as much as really possible. Actually restrict the amount of things that come in contact with your face including mobile phones. And also don't pick at your pimples!
+click here: http://phytolyft.com/ageless-aesthetic-cream/
